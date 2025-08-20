@@ -10,8 +10,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.biswal.ParkingLotSystem.dto.ParkingLot;
-import com.biswal.ParkingLotSystem.dto.Parkings;
+import com.biswal.ParkingLotSystem.entity.ParkingLot;
+import com.biswal.ParkingLotSystem.entity.Parkings;
 import com.biswal.ParkingLotSystem.service.ParkingLotServiceImpl;
 import com.biswal.ParkingLotSystem.service.ParkingsServiceImpl;
 
@@ -42,5 +42,7 @@ public class ParkingLotController {
 	public String saveParkingLot(@RequestBody ParkingLot plot) {
 		return service.saveParkingLot(plot);
 	}
+	
+	
 	
 }

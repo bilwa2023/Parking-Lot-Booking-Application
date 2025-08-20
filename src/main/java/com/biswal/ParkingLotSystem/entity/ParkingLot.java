@@ -1,4 +1,4 @@
-package com.biswal.ParkingLotSystem.dto;
+package com.biswal.ParkingLotSystem.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

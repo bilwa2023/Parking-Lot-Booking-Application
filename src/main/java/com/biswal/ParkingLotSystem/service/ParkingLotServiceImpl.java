@@ -5,7 +5,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.biswal.ParkingLotSystem.dto.ParkingLot;
+import com.biswal.ParkingLotSystem.entity.ParkingLot;
 import com.biswal.ParkingLotSystem.repository.ParkingLotRepo;
 
 @Service

@@ -1,7 +1,9 @@
-package com.biswal.ParkingLotSystem.dto;
+package com.biswal.ParkingLotSystem.entity;
 
+import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 
 @Entity
 public class Vehicle {
@@ -10,6 +12,8 @@ public class Vehicle {
 	private String brand;
 	private String model;
 	private String color;
+	@OneToMany(cascade=CascadeType.ALL)
+	private Parkings parkings;
 	
 	public String getVehicleno() {
 		return vehicleno;
